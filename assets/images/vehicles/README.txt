@@ -1,0 +1,1 @@
+Place vehicle images here or reference remote URLs.
